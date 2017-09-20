@@ -13,3 +13,5 @@ You have Dash addresses and produce a JSON file as input to the bmd-paywall.py s
 You have Dash addresses and produce a JSON file as input to the bmd-paywall.py script that you want to pay in Dash in small amounts over time.  Based on use case above you simply set the pmt_freq_ms to seconds (daily, weekly, monthly, annually) and tell the people to withdraw the coins when they show up, to another address.  This means the next time pmt_freq_ms exceeds current time the address will be visible and ready for the next deposit.
 
 _**Note:** The bmd-paywall.py does not transfer any coins by design.  That being said the users of the output it produces should trust the machine from where it was run and the creator of the JSON input file._
+
+Sample command line output:
