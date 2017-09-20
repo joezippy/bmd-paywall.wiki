@@ -14,5 +14,11 @@ You have Dash addresses and produce a JSON file as input to the bmd-paywall.py s
 
 _**Note:** The bmd-paywall.py does not transfer any coins by design.  That being said the users of the output it produces should trust the machine from where it was run and the creator of the JSON input file._
 
-Original Design:
+**cgi-bin output example:**
+![cgi-output](https://github.com/joezippy/bmd-paywall/blob/master/bmd-paywall-browser.png?raw=true)
+
+**cmd output example**
+![cmd-output](https://github.com/joezippy/bmd-paywall/blob/master/bmd-paywall-cmd.png?raw=true)
+
+**Original Design:**
 ![Design](https://github.com/joezippy/bmd-paywall/blob/master/bmd-paywall-org-design.png?raw=true)
