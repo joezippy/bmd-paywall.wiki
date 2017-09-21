@@ -9,3 +9,8 @@ Ok, so an admin set your paywall up... Now you want to add address and start col
 Here is an example of what we expect in the picture:
 
 https://drive.google.com/open?id=0B_RtXk_io2YmWDVSS0RRMjFmdzA
+
+Current Admins Follow:
+``@joezippy
+@coingun
+@dashingdude``
