@@ -1,4 +1,4 @@
-Ok, so an admin set your paywall up... Now you want to add address and start collecting tips from the wonderful Dash community!
+Ok, so an admin set your paywall up... Now you want to add addresses and start collecting tips from the wonderful Dash community!
 
 1. You need to post in the Dash Nation Slack channel #new_wallet_paywalls a clear picture of the person holding their phone, showing the address... We need to see a face, phone and address in picture.  The same picture.
 
